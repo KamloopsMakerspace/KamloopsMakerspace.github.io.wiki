@@ -1,3 +1,3 @@
 ### Resources
-* [Our Website](kamloopsmakerspace.com)
-* [Community Forum](community.kamloopsmakerspace.com)
+* [Our Website](http://kamloopsmakerspace.com)
+* [Community Forum](http://community.kamloopsmakerspace.com)
