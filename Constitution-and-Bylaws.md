@@ -1,9 +1,25 @@
 ## Constitution
-1) The name of the society is the Kamloops Makerspace Society
-2) The purposes of the society are:
-(a) To provide a physical space where makers, hobbyists, inventors, artists, engineers, and other innovative people from all walks of life, can come together and share ideas, knowledge, equipment, and opinions in a collaborative and creative atmosphere
-(b) To organize and host workshops focused on teaching specific or broad skills related to tinkering, using tools, and making things to members and the community
-(c) To provide related services and tools for fostering creativity in the intersection of art and technology as determined by the members
+
+### 1. Name
+The name of the society is **Kamloops Makerspace Society**
+
+### 2. Purpose
+The purposes of the society are:
+
+* a. To provide a physical space where makers, hobbyists, inventors, artists, engineers, and other innovative people from all walks of life, can come together and share ideas, knowledge, equipment, and opinions in a collaborative and creative atmosphere
+* b. To organize and host workshops focused on teaching specific or broad skills related to tinkering, using tools, and making things to members and the community
+* c. To provide related services and tools for fostering creativity in the intersection of art and technology as determined by the members
+
+### 3) Non-profit
+* a. The activities and purposes of the Society shall be carried on without purpose of gain for its directors or members and any income, profits or other accretions to the Society shall be used in promoting the purposes of the Society.
+* b No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society.
+* c. 
+
+### 4) Winding up
+Upon winding up or dissolution of the Society, the assets which remain after payment of all cost, charges, and expenses which are property incurred in the winding up shall be distributed to a registered charity or registered charities in British Columbia, as defined in the Income Tax Act(Canada), as may be determined by the members of the Society at the time of winding up or dissolution.
+
+### 5) Alterability
+The winding up clause shall not be altered.
 
 ## Bylaws
 
