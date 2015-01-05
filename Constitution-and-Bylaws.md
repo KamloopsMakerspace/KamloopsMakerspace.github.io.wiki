@@ -74,7 +74,7 @@ To be incorporated on **January 4, 2015**
 
 1. Notice of a general meeting must specify the place, day and hour of the meeting, and, in case of special business, the general nature of that business.
 2. The accidental omission to give notice of a meeting to, or the non-receipt of a notice by, any of the members entitled to receive notice does not invalidate proceedings at that meeting.
-3. Notice of meeting must be posted on the forum
+3. Notice of meeting must be posted on the forum at least 12 hours before the meeting
 
 **14** The first annual general meeting of the society must be held not more than 15 months after the date of incorporation and after that an annual general meeting must be held at least once in every calendar year and not more than 15 months after the holding of the last preceding annual general meeting.
 
@@ -97,7 +97,7 @@ Special business is
 
 1. Business, other than the election of a chair and the adjournment or termination of the meeting, must not be conducted at a general meeting at a time when a quorum is not present.
 2. If at any time during a general meeting there ceases to be a quorum present, business then in progress must be suspended until there is a quorum present or until the meeting is adjourned or terminated.
-3. A quorum is 60 percent of directors
+3. A quorum is 60 percent of directors 
 
 **17** If within 30 minutes from the time appointed for a general meeting a quorum is not present, the meeting, if convened on the requisition of members, must be terminated, but in any other case, it must stand adjourned to the same day in the next week, at the same time and place, and if, at the adjourned meeting, a quorum is not present within 30 minutes from the time appointed for the meeting, the members present constitute a quorum.
 
@@ -124,15 +124,15 @@ The members present must choose one of their number to be the chair.
 **22**
 
 1. A member who is present at a meeting of members and has been in good standing for the past 3 months is entitled to one vote.
-2. Voting is by show of hands
+2. Voting is by show of hands.
 3. Voting by proxy is not permitted.
 4. Members shall, in good faith, decide by rough consensus any question that may arise, including resolutions.
 5. If rough consensus is not reached on a question, the question may be decided by 80% of votes cast.
 6. Directors may choose by rough consensus to utilize the forum to reach rough consensus on a particular issue
     1. A poll will be created by one of the directors on the forum with the given question and possible options as decided during the meeting
-    2. Unless explicitely specified during the meeting, the poll will be set to terminate in 4 days
+    2. Unless explicitly specified during the meeting, the poll will be set to terminate in 4 days
     3. All members in good standing will be able to cast their vote on the subject while the poll is open
-    4. When the poll ends, the result is reviewd by the chair and if rough consensus is reached the resolution is approve
+    4. When the poll ends, the result is reviewed by the chair and if rough consensus is reached the resolution is approved
     5. If rough consensus is not reached on the issue via the poll on the forum, the question will be placed on the agenda for the next meeting of members
 
 ### Part 5 — Directors and Officers
@@ -166,7 +166,7 @@ The members present must choose one of their number to be the chair.
 1. If a director resigns his or her office or otherwise ceases to hold office, the remaining directors must appoint a member to take the place of the former director.
 2. An act or proceeding of the directors is not invalid merely because there are less than the prescribed number of directors in office.
 
-**28** The directors may, by special resolution, remove a director, before the expiration of his or her term of office, and may elect a successor to complete the term of office.
+**28** The directors may, by special resolution, remove a director, before the expiration of his or her term of office, and may have a general election to appoint a successor to complete the term of office.
 
 **29** A director must not be remunerated for being or acting as a director but a director must be reimbursed for all expenses necessarily and reasonably incurred by the director while engaged in the affairs of the society.
 
@@ -180,12 +180,12 @@ The members present must choose one of their number to be the chair.
 
 **31**
 
-1. The directors may delegate any, but not all, of their powers to committees consisting of the director or directors as they think fit.
+1. The directors may delegate any, but not all, of their powers to committees consisting of the members or directors as they think fit.
 2. A committee so formed in the exercise of the powers so delegated must conform to any rules imposed on it by the directors, and must report every act or thing done in exercise of those powers to the earliest meeting of the directors held after the act or thing has been done.
 
 **32** A committee must elect a chair of its meetings, but if no chair is elected, or if at a meeting the chair is not present within 30 minutes after the time appointed for holding the meeting, the directors present who are members of the committee must choose one of their number to be the chair of the meeting.
 
-**33** The members of a committee may meet and adjourn as they think proper.
+**33** The members of a committee may meet and adjourn as they think proper, after announcing via forum and making attendance available to all members
 
 **34** For a first meeting of directors held immediately following the appointment or election of a director or directors at an annual or other general meeting of members, or for a meeting of the directors at which a director is appointed to fill a vacancy in the directors, it is not necessary to give notice of the meeting to the newly elected or appointed director or directors for the meeting to be constituted, if a quorum of the directors is present.
 
@@ -194,10 +194,10 @@ The members present must choose one of their number to be the chair.
 
 **36**
 
-1. At a meeting of directors or of a committee of directors, the directors present shall attempt in good faith to decide by consensus any question that may arise.
+1. At a meeting of directors or of a committee of members, the directors present shall attempt in good faith to decide by consensus any question that may arise.
 2. If consensus is not reached, the question shall be decided by 80% of votes cast.
 
-**37** A resolution proposed at a meeting of directors or committee of directors need not be seconded, and the chair of a meeting may move or propose a resolution.
+**37** A resolution proposed at a meeting of directors or committee of members need not be seconded, and the chair of a meeting may move or propose a resolution.
 
 **38** A resolution in writing, signed by all the directors and placed with the minutes of the directors, is as valid and effective as if regularly passed at a meeting of directors.
 1) If a resolution in writing is discussed on the forum and is explicitly approved by all directors, is as valid and effective as if regularly passed at a meeting of directors.
@@ -210,6 +210,7 @@ The treasurer must
 2. render financial statements to the directors, members and others when required.
 3. enter into contracts on behalf of the society when directed to do so by the directors through a resolution or by members if directed to do so at an annual general or extraordinary general meeting.
 4. perform other financial duties as determined by the executive
+5. All books of account must be available to members for viewing upon request
 
 **40** Directors
 All directors, including the chairperson and the chief executive officer may be assigned any of the following tasks
@@ -242,7 +243,7 @@ All directors, including the chairperson and the chief executive officer may be 
 **44** The common seal must be affixed only when authorized by a resolution of the directors and then only in the presence of the persons specified in the resolution, or if no persons are specified, in the presence of two or more directors.
 
 ### Part 9 — Borrowing
-**45** In order to carry out the purposes of the society the directors may, on behalf of and in the name of the society, raise or secure the payment or repayment of money in the manner they decide, and, in particular but without limiting that power, by the issue of debentures.
+**45** In order to carry out the purposes of the society the directors may, on behalf of and in the name of the society, raise or secure the payment or repayment of money upon consensus of directors and membership as required.
 
 **46** A debenture must not be issued without the authorization of a special resolution.
 
