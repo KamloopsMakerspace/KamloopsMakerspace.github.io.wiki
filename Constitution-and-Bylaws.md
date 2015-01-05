@@ -13,10 +13,6 @@ The purposes of the society are:
 ### 3. Non-profit
 * a. The activities and purposes of the Society shall be carried on without purpose of gain for its directors or members and any income, profits or other accretions to the Society shall be used in promoting the purposes of the Society.
 * b No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society.
-* c. 
-
-### 4. Winding up
-Upon winding up or dissolution of the Society, the assets which remain after payment of all cost, charges, and expenses which are property incurred in the winding up shall be distributed to a registered charity or registered charities in British Columbia, as defined in the Income Tax Act(Canada), as may be determined by the members of the Society at the time of winding up or dissolution.
 
 # Bylaws
 Bylaws of Kamloops Makerspace Society
