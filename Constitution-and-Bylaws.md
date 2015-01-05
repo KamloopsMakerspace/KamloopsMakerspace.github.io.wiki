@@ -53,18 +53,14 @@ To be incorporated on **January 4, 2015**
 
 **8** Member expulsion
 
-1. A member may be expelled by a special resolution of the members passed at a general meeting.
+1. A member may be expelled by a special resolution of board of directors passed at a general meeting.
 2. The notice of special resolution for expulsion must be accompanied by a brief statement of the reasons for the proposed expulsion.
 3. The person who is the subject of the proposed resolution for expulsion must be given an opportunity to be heard at the general meeting before the special resolution is put to a vote.
 
 **9** Member standing
 
 1. All members are in good standing except a member who has failed to pay his or her current monthly membership fee, or any other subscription or debt due and owing by the member to the society, and the member is not in good standing so long as the debt remains unpaid.
-2. A member, who, due to temporary financial difficulty, is unable to pay monthly fees, or any other subscription or debt, may apply to the executive for a grace period or period of exception, which may be granted at the will of the executive for no more than three months. In order to receive an exemption, the member must
-    1. Have been in good standing for three or more months prior to the request.
-    2. Be experiencing unexpected financial difficulties.
-    3. Be willing to do volunteer work for the society.
-    4. The directors may either approve or reject the application for grace period without being required to provide an explanation to the applicant
+2. A member, who, due to temporary financial difficulty, is unable to pay monthly fees, or any other subscription or debt, may apply to the executive for a grace period or period of exception, which may be granted at the will of the directors.
 
 ### Part 3 — Meetings of Members
 
