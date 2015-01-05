@@ -12,12 +12,10 @@ The purposes of the society are:
 
 ### 3. Non-profit
 * a. The activities and purposes of the Society shall be carried on without purpose of gain for its directors or members and any income, profits or other accretions to the Society shall be used in promoting the purposes of the Society.
-* b No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society.
+* b. No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society.
 
 # Bylaws
 Bylaws of Kamloops Makerspace Society
-
-To be incorporated on **January 4, 2015**
 
 ### Part 1 — Interpretation
 
@@ -25,7 +23,7 @@ To be incorporated on **January 4, 2015**
 * **directors** means the directors of the society for the time being
 * **Society Act** means the [Society Act of British Columbia](http://www.bclaws.ca/civix/document/id/complete/statreg/96433_01) from time to time in force and all amendments to it
 * **registered address** of a member means the member’s address as recorded in the register of members
-* **rough consensus** means the consensus process described by the Internet Engineering Task Force in RFC 2418
+* **rough consensus** means the consensus process described by the [Internet Engineering Task Force in RFC 2418](https://www.ietf.org/rfc/rfc2418.txt)
 * **forum** means the online community discussion board accessible via http://community.kamloopsmakerspace.com/
 
 **2** The definitions in the Society Act on the date these bylaws become effective apply to these bylaws
@@ -280,3 +278,5 @@ All directors, including the chairperson and the chief executive officer may be 
 **57** On being admitted to membership, each member is entitled to, and the society must give the member without charge, a copy of the constitution and bylaws of the society in print or email attachment.
 
 **58** These bylaws must not be altered or added to except by special resolution.
+
+###### Last modified on **January 4, 2015**
