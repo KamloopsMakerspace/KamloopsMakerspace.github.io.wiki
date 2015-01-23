@@ -11,10 +11,10 @@ The purposes of the society are:
 * c. To provide related services and tools for fostering creativity and progress in the arts, science, and technology as determined by the members
 
 ### 3. Non-profit
-The activities and purposes of the Society shall be carried on without purpose of gain for its directors or members and any income, profits or other accretions to the Society shall be used in promoting the purposes of the Society.
+The activities and purposes of the Society shall be carried on without purpose of gain for its directors or members and any income, profits or other accretions to the Society shall be used in promoting the purposes of the Society. This rule must not be altered or added to except by special resolution.
 
 ### 4. Director remuneration
-No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society.
+No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society. This rule must not be altered or added to except by special resolution.
 
 # Bylaws
 Bylaws of Kamloops Makerspace Society
