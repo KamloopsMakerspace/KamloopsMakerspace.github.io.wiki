@@ -12,6 +12,8 @@ The purposes of the society are:
 
 ### 3. Non-profit
 * a. The activities and purposes of the Society shall be carried on without purpose of gain for its directors or members and any income, profits or other accretions to the Society shall be used in promoting the purposes of the Society.
+
+### 4. Director remuneration
 * b. No Director or Officer shall be remunerated for being or acting as a Director or Officer, but a Director or Officer may be reimbursed for all expenses necessarily and reasonably incurred by him (her) while engaged in the affairs of the Society.
 
 # Bylaws
