@@ -281,4 +281,4 @@ All directors, including the chairperson and the chief executive officer may be 
 
 **58** These bylaws must not be altered or added to except by special resolution.
 
-###### Last modified on **January 4, 2015**
+###### Last modified on **January 22, 2015**
