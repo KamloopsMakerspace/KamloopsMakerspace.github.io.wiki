@@ -14,5 +14,6 @@ Lets find all the makerspaces in British Columbia and list them here. Being in t
   * [Nanaimo Makerspace](http://makerspacenanaimo.org/) 
 
 ## Other Provinces in Canada
-Here is a list of other inspiring makerspaces in Canada, outside British Columbia
-* [Assent works (Winnipeg Makerspace)](http://assentworks.ca/)
+Here is a list some notable and inspiring makerspaces in other provinces of Canada, outside British Columbia
+* Manitoba: [Assent works (Winnipeg Makerspace)](http://assentworks.ca/)
+* Yukon: [YouKonstruct](http://yukonstruct.com/)
