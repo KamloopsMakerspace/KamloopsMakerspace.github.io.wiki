@@ -3,6 +3,10 @@ We rely on generous support of sponsors to be able to provide the tools and the 
 We have defined a few sponsorship packages that your organization can choose from. We are also open to offering a tailored approach to sponsors that are seeking long term partnership with us.
 
 ## GOLD $10000+
+* Two year drop-in membership package for 4 employees ($4800 value)
+* Permanent recognition on our wall of fame
+* Permanent logo+link on a special section of our website dedicated to sponsors
+* Acknowledgement on our community site and other social networks that we are actively using such as twitter, facebook and google+
 
 ## SILVER $5000+
 
