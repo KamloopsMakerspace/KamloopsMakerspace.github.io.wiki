@@ -7,6 +7,7 @@ We have defined a few sponsorship packages that your organization can choose fro
 * Permanent recognition on our wall of fame
 * Permanent logo+link on a special section of our website dedicated to sponsors
 * Acknowledgement on our community site and other social networks that we are actively using such as twitter, facebook and google+
+* Your logo, QR code and a thank you note next to each tool that was possible (directly or indirectly) with your donation
 
 ## SILVER $5000+
 
