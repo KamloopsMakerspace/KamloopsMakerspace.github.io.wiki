@@ -17,3 +17,6 @@ We have defined a few sponsorship packages that your organization can choose fro
 ##  Friends of Makerspace: less than $1000
 We appreciate every bit of help and support that we can receive. When you money or a tool that has a value of up to a $1000, as a token of our appreciation we will make sure your contribution is recognized in the community in the following forms:
 * Your name and a link to your business or favourite site will be posted on the forum with a picture of the tool that has been donated, or was purchase with the money you donated.
+
+# Other ways to engage with us
+* provide promo codes to members
