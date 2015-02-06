@@ -9,6 +9,7 @@ Lets find all the makerspaces in British Columbia and list them here. Being in t
   * [Fraser Valley Makerspace](http://fvmakers.com/)
 * Okanagan
   * [OK Makerspace](http://www.okmakerspace.com/)
+  * [Okanagan Makers](https://okanaganmakers.com/)
 * Vancouver Island
   * [Victoria Makerspace](http://makerspace.ca/)
   * [Nanaimo Makerspace](http://makerspacenanaimo.org/) 
